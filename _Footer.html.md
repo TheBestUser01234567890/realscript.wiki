@@ -1,5 +1,4 @@
-<html>
-<body>
+
 <script>
   function unhide() {
     let _element = document.getElementById('DaHiddenDiv');
@@ -12,5 +11,3 @@
   <p>WHO ARE YOU.<p>
   <textarea id="name" data-type="name">WRITE YOUR NAME HERE</textarea>
 </div>
-</body>
-</html>
